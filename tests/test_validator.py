@@ -10,7 +10,6 @@ def valid_metadata():
         "prerelease": False,
     }
 
-
 def test_accepts_valid_release_metadata():
     assert validate_release_metadata(valid_metadata()) == []
 
