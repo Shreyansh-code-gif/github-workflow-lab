@@ -11,9 +11,7 @@ def valid_metadata():
     }
 
 def test_accepts_valid_release_metadata():
-    metadata = valid_metadata()
-    metadata["tag_name"] = "not-a-version"
-    assert validate_release_metadata(metadata) == []
+    assert validate_release_metadata(valid_metadata()) == []
 
 
 def test_rejects_non_object_document():
