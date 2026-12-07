@@ -1,0 +1,24 @@
+name: Workflow improvement
+description: Suggest an improvement to CI or repository operations.
+title: "[Workflow]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Current friction
+      description: What is difficult, slow, or error-prone today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Trade-offs and risks
+    validations:
+      required: false

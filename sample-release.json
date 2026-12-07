@@ -1,0 +1,7 @@
+{
+  "tag_name": "v1.2.3",
+  "name": "Release 1.2.3",
+  "body": "Example release metadata for the GitHub Workflow Lab.",
+  "draft": false,
+  "prerelease": false
+}
